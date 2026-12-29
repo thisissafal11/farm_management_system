@@ -1,0 +1,7 @@
+backend/target/
+backend/data/
+mobile/.dart_tool/
+mobile/build/
+.env
+*.mv.db
+*.trace.db
